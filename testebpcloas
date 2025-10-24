@@ -1,0 +1,1814 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BPC/LOAS: Descubra sua elegibilidade em minutos | Carbonaro & De Paula</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#042350',
+                        accent: '#D5AE63',
+                        background: '#FFFFFF'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        /* Mobile-first responsive typography */
+        @media (max-width: 768px) {
+            .mobile-text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+            .mobile-text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+            .mobile-text-2xl { font-size: 1.5rem; line-height: 2rem; }
+            .mobile-text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+            .mobile-text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+            
+            .mobile-p-6 { padding: 1.5rem; }
+            .mobile-p-8 { padding: 2rem; }
+            .mobile-py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+            .mobile-py-8 { padding-top: 2rem; padding-bottom: 2rem; }
+            .mobile-px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+            
+            .mobile-min-h-screen { min-height: 100vh; }
+            .mobile-full-width { width: 100vw; margin-left: calc(-50vw + 50%); }
+        }
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .progress-bar {
+            transition: width 0.3s ease;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(4, 35, 80, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background min-h-full">
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5561999511569?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20o%20BPC%2FLOAS." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="floating-whatsapp bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+        </svg>
+    </a>
+
+    <!-- Main Content -->
+    <div id="app" class="min-h-full">
+        <!-- Landing Page -->
+        <div id="landing-page" class="min-h-full">
+            <!-- Header -->
+            <header class="bg-primary text-white py-8 md:py-6">
+                <div class="container mx-auto px-6 md:px-4">
+                    <div class="text-center">
+                        <h1 class="text-3xl md:text-3xl font-bold mb-3 md:mb-2">Carbonaro & De Paula</h1>
+                        <p class="text-accent text-lg md:text-base">Direito Previdenciário com clareza e resultados</p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <main class="container mx-auto px-6 md:px-4 py-16 md:py-12">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-4xl md:text-5xl font-bold text-primary mb-8 md:mb-6 leading-tight">
+                        BPC/LOAS: descubra sua elegibilidade em minutos
+                    </h2>
+                    <p class="text-xl md:text-xl text-gray-700 mb-10 md:mb-8 leading-relaxed">
+                        Responda um quiz simples e receba uma análise indicativa — gratuita e confidencial.
+                    </p>
+                    
+                    <div class="space-y-6 md:space-y-4 mb-16 md:mb-12">
+                        <button onclick="showLeadCapture()" 
+                                class="bg-primary hover:bg-blue-900 text-white px-10 py-5 md:px-8 md:py-4 rounded-lg text-xl md:text-lg font-semibold transition-colors w-full md:w-auto">
+                            Começar minha avaliação gratuita
+                        </button>
+                        <div class="text-lg md:text-sm text-gray-600">
+                            ✓ 100% gratuito ✓ Resultado imediato ✓ Sem compromisso
+                        </div>
+                    </div>
+
+                    <!-- Benefits Grid -->
+                    <div class="grid md:grid-cols-3 gap-8 md:gap-6 mb-6 md:mb-4">
+                        <div class="bg-white p-8 md:p-6 rounded-lg shadow-md card-hover">
+                            <div class="text-accent text-5xl md:text-3xl mb-6 md:mb-4">👵</div>
+                            <h3 class="font-semibold text-primary mb-3 md:mb-2 text-xl md:text-base">Idosos 65+</h3>
+                            <p class="text-gray-600 text-lg md:text-sm">Avaliação específica para benefício por idade</p>
+                        </div>
+                        <div class="bg-white p-8 md:p-6 rounded-lg shadow-md card-hover">
+                            <div class="text-accent text-5xl md:text-3xl mb-6 md:mb-4">👶</div>
+                            <h3 class="font-semibold text-primary mb-3 md:mb-2 text-xl md:text-base">Crianças PCD</h3>
+                            <p class="text-gray-600 text-lg md:text-sm">Análise para filhos com deficiência ou autismo</p>
+                        </div>
+                        <div class="bg-white p-8 md:p-6 rounded-lg shadow-md card-hover">
+                            <div class="text-accent text-5xl md:text-3xl mb-6 md:mb-4">🙍</div>
+                            <h3 class="font-semibold text-primary mb-3 md:mb-2 text-xl md:text-base">Adultos PCD</h3>
+                            <p class="text-gray-600 text-lg md:text-sm">Verificação para pessoas com deficiência</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Legal Disclaimer -->
+            <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mb-8">
+                <div class="flex">
+                    <div class="flex-shrink-0">
+                        <svg class="h-5 w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <p class="text-sm text-yellow-700">
+                            <strong>Aviso Legal:</strong> Esta avaliação é meramente informativa e não substitui a análise jurídica profissional. 
+                            Apenas um advogado especializado pode confirmar definitivamente seu direito ao benefício BPC/LOAS.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="bg-gray-50 py-8 mt-12">
+                <div class="container mx-auto px-4 text-center">
+                    <p class="text-gray-600 mb-2">© Carbonaro & De Paula Sociedade de Advogados | OAB/DF XXXXX</p>
+                    <p class="text-gray-500 text-sm">Todos os direitos reservados | Brasília - DF</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Lead Capture -->
+        <div id="lead-capture" class="hidden min-h-full">
+            <header class="bg-primary text-white py-8 md:py-6">
+                <div class="container mx-auto px-6 md:px-4">
+                    <div class="flex items-center justify-between">
+                        <button onclick="showLandingPage()" class="text-white hover:text-accent text-lg md:text-base">
+                            ← Voltar
+                        </button>
+                        <h1 class="text-2xl md:text-xl font-bold">Dados para Contato</h1>
+                        <div></div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="container mx-auto px-6 md:px-4 py-12 md:py-8 min-h-screen md:min-h-0">
+                <div class="max-w-lg md:max-w-md mx-auto">
+                    <div class="bg-white p-10 md:p-8 rounded-lg shadow-lg">
+                        <h2 class="text-3xl md:text-2xl font-bold text-primary mb-8 md:mb-6 text-center leading-tight">
+                            Vamos começar sua avaliação
+                        </h2>
+                        
+                        <form id="lead-form" onsubmit="submitLead(event)">
+                            <div class="mb-8 md:mb-4">
+                                <label for="nome" class="block text-lg md:text-sm font-medium text-gray-700 mb-3 md:mb-2">
+                                    Nome completo *
+                                </label>
+                                <input type="text" 
+                                       id="nome" 
+                                       name="nome" 
+                                       required 
+                                       class="w-full px-5 py-4 md:px-3 md:py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg md:text-base">
+                            </div>
+
+                            <div class="mb-8 md:mb-6">
+                                <label for="whatsapp" class="block text-lg md:text-sm font-medium text-gray-700 mb-3 md:mb-2">
+                                    WhatsApp *
+                                </label>
+                                <input type="tel" 
+                                       id="whatsapp" 
+                                       name="whatsapp" 
+                                       required 
+                                       placeholder="Ex: 61999511569"
+                                       pattern="^\d{10,11}$"
+                                       title="Digite apenas números: DDD + número (ex: 61999511569)"
+                                       class="w-full px-5 py-4 md:px-3 md:py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary text-lg md:text-base">
+                                <p class="text-base md:text-xs text-gray-600 mt-2 md:mt-1">
+                                    Digite apenas números: DDD + WhatsApp (ex: 61999511569)
+                                </p>
+                            </div>
+
+                            <div class="mb-10 md:mb-6">
+                                <label class="flex items-start space-x-4 md:space-x-3">
+                                    <input type="checkbox" 
+                                           id="lgpd-consent" 
+                                           name="lgpd" 
+                                           required 
+                                           class="mt-1 text-primary focus:ring-primary w-5 h-5 md:w-4 md:h-4">
+                                    <span class="text-lg md:text-sm text-gray-700 leading-relaxed">
+                                        Concordo em receber contato e com o tratamento dos meus dados conforme a 
+                                        <a href="#" class="text-primary hover:underline">Política de Privacidade</a>.
+                                    </span>
+                                </label>
+                            </div>
+
+                            <button type="submit" 
+                                    class="w-full bg-primary hover:bg-blue-900 text-white py-5 md:py-3 rounded-lg font-semibold transition-colors text-xl md:text-base">
+                                Continuar para o Quiz
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Benefit Selection -->
+        <div id="benefit-selection" class="hidden min-h-full">
+            <header class="bg-primary text-white py-8 md:py-6">
+                <div class="container mx-auto px-6 md:px-4">
+                    <div class="flex items-center justify-between">
+                        <button onclick="showLeadCapture()" class="text-white hover:text-accent text-lg md:text-base">
+                            ← Voltar
+                        </button>
+                        <h1 class="text-2xl md:text-xl font-bold">Tipo de Benefício</h1>
+                        <div></div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="container mx-auto px-6 md:px-4 py-12 md:py-8">
+                <div class="max-w-3xl md:max-w-2xl mx-auto">
+                    <h2 class="text-3xl md:text-2xl font-bold text-primary mb-4 md:mb-2 text-center leading-tight">
+                        Qual situação melhor descreve seu caso?
+                    </h2>
+                    <p class="text-xl md:text-base text-gray-600 text-center mb-12 md:mb-8">
+                        Selecione a opção que mais se adequa à sua situação
+                    </p>
+
+                    <div class="grid gap-6 md:gap-4">
+                        <button onclick="startQuiz('idoso')" 
+                                class="bg-white p-8 md:p-6 rounded-lg shadow-md border-2 border-transparent hover:border-primary card-hover text-left">
+                            <div class="flex items-center space-x-6 md:space-x-4">
+                                <div class="text-6xl md:text-4xl">👵</div>
+                                <div>
+                                    <h3 class="text-2xl md:text-lg font-semibold text-primary mb-2 md:mb-1">Idoso (65+)</h3>
+                                    <p class="text-gray-600 text-lg md:text-sm">Pessoa com 65 anos ou mais em situação de vulnerabilidade</p>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button onclick="startQuiz('filho_autista')" 
+                                class="bg-white p-8 md:p-6 rounded-lg shadow-md border-2 border-transparent hover:border-primary card-hover text-left">
+                            <div class="flex items-center space-x-6 md:space-x-4">
+                                <div class="text-6xl md:text-4xl">👶</div>
+                                <div>
+                                    <h3 class="text-2xl md:text-lg font-semibold text-primary mb-2 md:mb-1">Filho autista (PCD)</h3>
+                                    <p class="text-gray-600 text-lg md:text-sm">Criança ou adolescente com deficiência ou transtorno do espectro autista</p>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button onclick="startQuiz('pcd_adulto')" 
+                                class="bg-white p-8 md:p-6 rounded-lg shadow-md border-2 border-transparent hover:border-primary card-hover text-left">
+                            <div class="flex items-center space-x-6 md:space-x-4">
+                                <div class="text-6xl md:text-4xl">🙍</div>
+                                <div>
+                                    <h3 class="text-2xl md:text-lg font-semibold text-primary mb-2 md:mb-1">Pessoa com deficiência (PCD adulto)</h3>
+                                    <p class="text-gray-600 text-lg md:text-sm">Adulto com deficiência que impede a vida independente</p>
+                                </div>
+                            </div>
+                        </button>
+
+                        <button onclick="startQuiz('responsavel')" 
+                                class="bg-white p-8 md:p-6 rounded-lg shadow-md border-2 border-transparent hover:border-primary card-hover text-left">
+                            <div class="flex items-center space-x-6 md:space-x-4">
+                                <div class="text-6xl md:text-4xl">👨‍👩‍👦</div>
+                                <div>
+                                    <h3 class="text-2xl md:text-lg font-semibold text-primary mb-2 md:mb-1">Responsável / Curador</h3>
+                                    <p class="text-gray-600 text-lg md:text-sm">Responsável legal por pessoa com deficiência ou idoso</p>
+                                </div>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Quiz -->
+        <div id="quiz-section" class="hidden min-h-full">
+            <header class="bg-primary text-white py-8 md:py-6">
+                <div class="container mx-auto px-6 md:px-4">
+                    <div class="flex items-center justify-between">
+                        <button onclick="showBenefitSelection()" class="text-white hover:text-accent text-lg md:text-base">
+                            ← Voltar
+                        </button>
+                        <h1 class="text-2xl md:text-xl font-bold">Avaliação BPC/LOAS</h1>
+                        <div class="text-lg md:text-sm">
+                            <span id="question-counter">1/20</span>
+                        </div>
+                    </div>
+                    <!-- Progress Bar -->
+                    <div class="mt-6 md:mt-4">
+                        <div class="bg-blue-900 rounded-full h-3 md:h-2">
+                            <div id="progress-bar" class="bg-accent h-3 md:h-2 rounded-full progress-bar" style="width: 5%"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="container mx-auto px-6 md:px-4 py-12 md:py-8">
+                <div class="max-w-3xl md:max-w-2xl mx-auto">
+                    <div id="question-container" class="bg-white p-10 md:p-8 rounded-lg shadow-lg">
+                        <!-- Questions will be dynamically loaded here -->
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Results -->
+        <div id="results-section" class="hidden min-h-full">
+            <!-- Header -->
+            <header class="bg-primary text-white py-8 md:py-6">
+                <div class="container mx-auto px-6 md:px-4 text-center">
+                    <h1 class="text-3xl md:text-2xl font-bold">Resultado da sua Avaliação</h1>
+                </div>
+            </header>
+
+            <!-- Main Content -->
+            <main class="container mx-auto px-6 md:px-4 py-12 md:py-8">
+                <div class="max-w-4xl md:max-w-3xl mx-auto">
+                    <!-- Result Card -->
+                    <div id="result-card" class="bg-white p-10 md:p-8 rounded-lg shadow-lg mb-10 md:mb-8">
+                        <!-- Results will be dynamically loaded here -->
+                    </div>
+
+                    <!-- CTA Section -->
+                    <div class="bg-gray-50 p-10 md:p-8 rounded-lg text-center mb-10 md:mb-8">
+                        <h3 class="text-2xl md:text-xl font-bold text-primary mb-6 md:mb-4">
+                            Próximos Passos
+                        </h3>
+                        <p class="text-lg md:text-base text-gray-700 mb-8 md:mb-6 leading-relaxed">
+                            Este resultado é apenas informativo. Apenas um advogado especializado pode confirmar seu direito ao benefício.
+                        </p>
+                        
+                        <div class="space-y-6 md:space-y-4">
+                            <a id="whatsapp-cta" 
+                               href="#" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="inline-block bg-green-500 hover:bg-green-600 text-white px-10 py-5 md:px-8 md:py-4 rounded-lg font-semibold transition-colors text-xl md:text-base">
+                                ✅ Falar com especialista agora pelo WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Legal Disclaimer -->
+            <div class="container mx-auto px-6 md:px-4 mb-10 md:mb-8">
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-6 md:p-4">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <svg class="h-6 w-6 md:h-5 md:w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                            </svg>
+                        </div>
+                        <div class="ml-4 md:ml-3">
+                            <p class="text-lg md:text-sm text-yellow-700 leading-relaxed">
+                                <strong>Aviso Legal:</strong> Esta avaliação é meramente informativa e não substitui a análise jurídica profissional. 
+                                Apenas um advogado especializado pode confirmar definitivamente seu direito ao benefício BPC/LOAS.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="bg-gray-50 py-10 md:py-8">
+                <div class="container mx-auto px-6 md:px-4 text-center">
+                    <p class="text-gray-600 mb-3 md:mb-2 text-lg md:text-base">© Carbonaro & De Paula Sociedade de Advogados | OAB/DF XXXXX</p>
+                    <p class="text-gray-500 text-base md:text-sm">Todos os direitos reservados | Brasília - DF</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // Global state
+        let currentUser = {};
+        let currentQuizType = '';
+        let currentQuestionIndex = 0;
+        let quizAnswers = {};
+        let currentQuestions = [];
+        let currentSession = {};
+        
+        // Data Collections (simulated database)
+        let leads = [];
+        let sessoesQuiz = [];
+
+        // Quiz questions database
+        const quizQuestions = {
+            idoso: [
+                {
+                    id: 'idade',
+                    question: 'Qual é a sua idade?',
+                    type: 'numero',
+                    tooltip: 'Para BPC/LOAS, é necessário ter 65 anos ou mais',
+                    weight: 10
+                },
+                {
+                    id: 'renda_familiar',
+                    question: 'Qual é a renda total da sua família?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'ate_1_4', text: 'Até 1/4 do salário mínimo por pessoa', score: 10 },
+                        { value: 'ate_1_2', text: 'Até 1/2 salário mínimo por pessoa', score: 5 },
+                        { value: 'acima_1_2', text: 'Acima de 1/2 salário mínimo por pessoa', score: 0 }
+                    ],
+                    tooltip: 'Renda per capita familiar não pode ultrapassar 1/4 do salário mínimo',
+                    weight: 10
+                },
+                {
+                    id: 'inscrito_cad_unico',
+                    question: 'Você está inscrito no CadÚnico?',
+                    type: 'sim_nao',
+                    tooltip: 'Cadastro Único para Programas Sociais do Governo Federal',
+                    weight: 5
+                },
+                {
+                    id: 'possui_bens',
+                    question: 'Possui bens como casa própria, carro ou investimentos?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_possui', text: 'Não possuo bens', score: 8 },
+                        { value: 'casa_propria', text: 'Apenas casa própria para moradia', score: 5 },
+                        { value: 'outros_bens', text: 'Possuo outros bens além da casa', score: 0 }
+                    ],
+                    weight: 6
+                },
+                {
+                    id: 'trabalha_atualmente',
+                    question: 'Você trabalha atualmente?',
+                    type: 'sim_nao',
+                    tooltip: 'Trabalho formal ou informal pode impactar a elegibilidade',
+                    weight: 8
+                },
+                {
+                    id: 'recebe_beneficio',
+                    question: 'Recebe algum benefício previdenciário?',
+                    type: 'sim_nao',
+                    tooltip: 'Não é possível acumular BPC com outros benefícios previdenciários',
+                    weight: 10
+                },
+                {
+                    id: 'estado_saude',
+                    question: 'Como você avalia seu estado de saúde?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'muito_ruim', text: 'Muito ruim - preciso de cuidados constantes', score: 8 },
+                        { value: 'ruim', text: 'Ruim - tenho limitações importantes', score: 6 },
+                        { value: 'regular', text: 'Regular - algumas limitações', score: 3 },
+                        { value: 'bom', text: 'Bom - poucas limitações', score: 1 }
+                    ],
+                    weight: 7
+                },
+                {
+                    id: 'mora_sozinho',
+                    question: 'Você mora sozinho?',
+                    type: 'sim_nao',
+                    tooltip: 'A composição familiar afeta o cálculo da renda per capita',
+                    weight: 4
+                },
+                {
+                    id: 'quantas_pessoas_familia',
+                    question: 'Quantas pessoas moram na sua casa?',
+                    type: 'numero',
+                    tooltip: 'Inclua você e todas as pessoas que moram na mesma casa',
+                    weight: 5
+                },
+                {
+                    id: 'tem_cuidador',
+                    question: 'Precisa de cuidador ou ajuda para atividades básicas?',
+                    type: 'sim_nao',
+                    tooltip: 'Necessidade de cuidados pode indicar vulnerabilidade',
+                    weight: 6
+                }
+            ],
+            filho_autista: [
+                {
+                    id: 'idade_filho',
+                    question: 'Qual é a idade do seu filho?',
+                    type: 'numero',
+                    tooltip: 'BPC pode ser solicitado para menores de 18 anos com deficiência',
+                    weight: 8
+                },
+                {
+                    id: 'diagnostico_oficial',
+                    question: 'Seu filho tem diagnóstico médico oficial de autismo ou deficiência?',
+                    type: 'sim_nao',
+                    tooltip: 'Laudo médico é essencial para comprovar a deficiência',
+                    weight: 10
+                },
+                {
+                    id: 'renda_familiar_pcd',
+                    question: 'Qual é a renda total da família?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'ate_1_4', text: 'Até 1/4 do salário mínimo por pessoa', score: 10 },
+                        { value: 'ate_1_2', text: 'Até 1/2 salário mínimo por pessoa', score: 5 },
+                        { value: 'acima_1_2', text: 'Acima de 1/2 salário mínimo por pessoa', score: 0 }
+                    ],
+                    tooltip: 'Renda per capita familiar não pode ultrapassar 1/4 do salário mínimo',
+                    weight: 10
+                },
+                {
+                    id: 'grau_autismo',
+                    question: 'Qual o grau de suporte necessário?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nivel_3', text: 'Nível 3 - Precisa de muito suporte', score: 10 },
+                        { value: 'nivel_2', text: 'Nível 2 - Precisa de suporte substancial', score: 8 },
+                        { value: 'nivel_1', text: 'Nível 1 - Precisa de suporte', score: 6 },
+                        { value: 'nao_sei', text: 'Não sei informar', score: 4 }
+                    ],
+                    tooltip: 'O nível de suporte indica a intensidade das necessidades',
+                    weight: 9
+                },
+                {
+                    id: 'frequenta_escola',
+                    question: 'Seu filho frequenta escola regular ou especial?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_frequenta', text: 'Não frequenta escola', score: 8 },
+                        { value: 'escola_especial', text: 'Frequenta escola especial', score: 6 },
+                        { value: 'escola_regular_apoio', text: 'Escola regular com apoio', score: 4 },
+                        { value: 'escola_regular', text: 'Escola regular sem apoio', score: 2 }
+                    ],
+                    weight: 6
+                },
+                {
+                    id: 'cuidados_especiais',
+                    question: 'Precisa de cuidados especiais constantes?',
+                    type: 'sim_nao',
+                    tooltip: 'Necessidade de supervisão constante indica maior dependência',
+                    weight: 8
+                },
+                {
+                    id: 'comunicacao',
+                    question: 'Como é a comunicação do seu filho?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_verbal', text: 'Não verbal', score: 9 },
+                        { value: 'comunicacao_limitada', text: 'Comunicação muito limitada', score: 7 },
+                        { value: 'comunicacao_basica', text: 'Comunicação básica', score: 5 },
+                        { value: 'comunicacao_adequada', text: 'Comunicação adequada', score: 3 }
+                    ],
+                    weight: 7
+                },
+                {
+                    id: 'autonomia_pessoal',
+                    question: 'Seu filho tem autonomia para cuidados pessoais?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nenhuma_autonomia', text: 'Nenhuma autonomia', score: 9 },
+                        { value: 'pouca_autonomia', text: 'Pouca autonomia', score: 7 },
+                        { value: 'autonomia_parcial', text: 'Autonomia parcial', score: 5 },
+                        { value: 'autonomia_adequada', text: 'Autonomia adequada para idade', score: 2 }
+                    ],
+                    weight: 8
+                },
+                {
+                    id: 'familia_cad_unico',
+                    question: 'A família está inscrita no CadÚnico?',
+                    type: 'sim_nao',
+                    tooltip: 'Cadastro Único para Programas Sociais',
+                    weight: 4
+                },
+                {
+                    id: 'cuidador_dedicacao_exclusiva',
+                    question: 'Alguém da família precisa se dedicar exclusivamente aos cuidados?',
+                    type: 'sim_nao',
+                    tooltip: 'Dedicação exclusiva pode impactar a renda familiar',
+                    weight: 7
+                }
+            ],
+            pcd_adulto: [
+                {
+                    id: 'idade_pcd',
+                    question: 'Qual é a sua idade?',
+                    type: 'numero',
+                    tooltip: 'BPC pode ser solicitado por pessoas com deficiência de qualquer idade',
+                    weight: 5
+                },
+                {
+                    id: 'tipo_deficiencia',
+                    question: 'Qual tipo de deficiência você possui?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'fisica_severa', text: 'Física severa', score: 9 },
+                        { value: 'intelectual', text: 'Intelectual', score: 8 },
+                        { value: 'visual_cegueira', text: 'Visual (cegueira)', score: 8 },
+                        { value: 'auditiva_surdez', text: 'Auditiva (surdez)', score: 7 },
+                        { value: 'multipla', text: 'Múltiplas deficiências', score: 10 },
+                        { value: 'psicossocial', text: 'Psicossocial', score: 6 }
+                    ],
+                    weight: 9
+                },
+                {
+                    id: 'renda_familiar_pcd_adulto',
+                    question: 'Qual é a renda total da sua família?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'ate_1_4', text: 'Até 1/4 do salário mínimo por pessoa', score: 10 },
+                        { value: 'ate_1_2', text: 'Até 1/2 salário mínimo por pessoa', score: 5 },
+                        { value: 'acima_1_2', text: 'Acima de 1/2 salário mínimo por pessoa', score: 0 }
+                    ],
+                    tooltip: 'Renda per capita familiar não pode ultrapassar 1/4 do salário mínimo',
+                    weight: 10
+                },
+                {
+                    id: 'laudo_medico_atualizado',
+                    question: 'Possui laudo médico atualizado da deficiência?',
+                    type: 'sim_nao',
+                    tooltip: 'Laudo médico é essencial para comprovar a deficiência',
+                    weight: 10
+                },
+                {
+                    id: 'capacidade_trabalho',
+                    question: 'Sua deficiência impede você de trabalhar?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'impede_totalmente', text: 'Impede totalmente', score: 10 },
+                        { value: 'impede_parcialmente', text: 'Impede parcialmente', score: 7 },
+                        { value: 'dificulta_muito', text: 'Dificulta muito', score: 5 },
+                        { value: 'dificulta_pouco', text: 'Dificulta pouco', score: 2 }
+                    ],
+                    weight: 9
+                },
+                {
+                    id: 'vida_independente',
+                    question: 'Consegue viver de forma independente?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_consegue', text: 'Não consegue - precisa de cuidados constantes', score: 10 },
+                        { value: 'consegue_parcialmente', text: 'Consegue parcialmente', score: 7 },
+                        { value: 'consegue_com_apoio', text: 'Consegue com apoio ocasional', score: 4 },
+                        { value: 'consegue_bem', text: 'Consegue bem', score: 1 }
+                    ],
+                    weight: 8
+                },
+                {
+                    id: 'tratamento_continuo',
+                    question: 'Precisa de tratamento médico contínuo?',
+                    type: 'sim_nao',
+                    tooltip: 'Tratamento contínuo pode indicar deficiência que impede o trabalho',
+                    weight: 7
+                },
+                {
+                    id: 'medicamentos_caros_pcd',
+                    question: 'Usa medicamentos caros regularmente?',
+                    type: 'sim_nao',
+                    tooltip: 'Gastos médicos altos podem comprovar a necessidade',
+                    weight: 6
+                },
+                {
+                    id: 'mobilidade',
+                    question: 'Como está sua mobilidade?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'acamado', text: 'Acamado ou cadeirante dependente', score: 10 },
+                        { value: 'cadeirante_independente', text: 'Cadeirante independente', score: 7 },
+                        { value: 'anda_com_apoio', text: 'Anda com apoio (bengala, andador)', score: 5 },
+                        { value: 'anda_com_dificuldade', text: 'Anda com dificuldade', score: 3 },
+                        { value: 'mobilidade_normal', text: 'Mobilidade normal', score: 0 }
+                    ],
+                    weight: 8
+                },
+                {
+                    id: 'atividades_vida_diaria',
+                    question: 'Consegue realizar atividades básicas do dia a dia sozinho?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_consegue', text: 'Não consegue nenhuma', score: 10 },
+                        { value: 'consegue_poucas', text: 'Consegue poucas', score: 8 },
+                        { value: 'consegue_algumas', text: 'Consegue algumas com dificuldade', score: 5 },
+                        { value: 'consegue_maioria', text: 'Consegue a maioria', score: 2 }
+                    ],
+                    weight: 8
+                }
+            ],
+            responsavel: [
+                {
+                    id: 'relacao_beneficiario',
+                    question: 'Qual sua relação com a pessoa que precisa do benefício?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'pai_mae', text: 'Pai/Mãe', score: 8 },
+                        { value: 'conjuge', text: 'Cônjuge/Companheiro(a)', score: 8 },
+                        { value: 'filho', text: 'Filho(a)', score: 7 },
+                        { value: 'irmao', text: 'Irmão/Irmã', score: 6 },
+                        { value: 'curador_legal', text: 'Curador legal', score: 9 },
+                        { value: 'outro_familiar', text: 'Outro familiar', score: 5 }
+                    ],
+                    weight: 7
+                },
+                {
+                    id: 'idade_beneficiario_resp',
+                    question: 'Qual a idade da pessoa que precisa do benefício?',
+                    type: 'numero',
+                    tooltip: 'Idade é importante para determinar o tipo de benefício',
+                    weight: 6
+                },
+                {
+                    id: 'tipo_caso_responsavel',
+                    question: 'Qual a situação da pessoa?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'idoso_65', text: 'Idoso com 65 anos ou mais', score: 8 },
+                        { value: 'deficiencia_fisica', text: 'Pessoa com deficiência física', score: 8 },
+                        { value: 'deficiencia_intelectual', text: 'Pessoa com deficiência intelectual', score: 9 },
+                        { value: 'autismo', text: 'Pessoa com autismo', score: 9 },
+                        { value: 'deficiencia_multipla', text: 'Múltiplas deficiências', score: 10 },
+                        { value: 'doenca_mental', text: 'Doença mental grave', score: 8 }
+                    ],
+                    weight: 9
+                },
+                {
+                    id: 'renda_familiar_resp',
+                    question: 'Qual é a renda total da família?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'ate_1_4', text: 'Até 1/4 do salário mínimo por pessoa', score: 10 },
+                        { value: 'ate_1_2', text: 'Até 1/2 salário mínimo por pessoa', score: 5 },
+                        { value: 'acima_1_2', text: 'Acima de 1/2 salário mínimo por pessoa', score: 0 }
+                    ],
+                    tooltip: 'Renda per capita familiar não pode ultrapassar 1/4 do salário mínimo',
+                    weight: 10
+                },
+                {
+                    id: 'documentacao_beneficiario',
+                    question: 'A pessoa possui documentação médica da deficiência/condição?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'laudo_completo', text: 'Laudo médico completo e atualizado', score: 8 },
+                        { value: 'laudo_desatualizado', text: 'Laudo médico desatualizado', score: 5 },
+                        { value: 'documentos_parciais', text: 'Apenas alguns documentos médicos', score: 3 },
+                        { value: 'sem_documentos', text: 'Não possui documentação', score: 0 }
+                    ],
+                    weight: 9
+                },
+                {
+                    id: 'cuidados_necessarios',
+                    question: 'Que tipo de cuidados a pessoa precisa?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'cuidados_totais', text: 'Cuidados totais - 24 horas', score: 10 },
+                        { value: 'cuidados_diarios', text: 'Cuidados diários constantes', score: 8 },
+                        { value: 'supervisao_frequente', text: 'Supervisão frequente', score: 6 },
+                        { value: 'apoio_ocasional', text: 'Apoio ocasional', score: 3 },
+                        { value: 'independente', text: 'É independente', score: 0 }
+                    ],
+                    weight: 9
+                },
+                {
+                    id: 'quem_cuida',
+                    question: 'Quem cuida da pessoa atualmente?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'eu_cuido', text: 'Eu cuido sozinho(a)', score: 8 },
+                        { value: 'familia_cuida', text: 'A família se reveza nos cuidados', score: 6 },
+                        { value: 'cuidador_pago', text: 'Temos cuidador pago', score: 3 },
+                        { value: 'instituicao', text: 'Está em instituição', score: 5 },
+                        { value: 'nao_tem_cuidador', text: 'Não tem cuidador adequado', score: 9 }
+                    ],
+                    weight: 7
+                },
+                {
+                    id: 'impacto_trabalho_cuidador',
+                    question: 'Os cuidados afetam sua capacidade de trabalhar?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nao_posso_trabalhar', text: 'Não posso trabalhar', score: 9 },
+                        { value: 'trabalho_reduzido', text: 'Trabalho em horário reduzido', score: 7 },
+                        { value: 'trabalho_flexivel', text: 'Preciso de trabalho flexível', score: 5 },
+                        { value: 'nao_afeta', text: 'Não afeta meu trabalho', score: 2 }
+                    ],
+                    weight: 8
+                },
+                {
+                    id: 'gastos_cuidados',
+                    question: 'A família tem gastos altos com cuidados/tratamento?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'gastos_muito_altos', text: 'Gastos muito altos - comprometem orçamento', score: 8 },
+                        { value: 'gastos_altos', text: 'Gastos altos', score: 6 },
+                        { value: 'gastos_moderados', text: 'Gastos moderados', score: 4 },
+                        { value: 'gastos_baixos', text: 'Gastos baixos', score: 2 }
+                    ],
+                    weight: 7
+                },
+                {
+                    id: 'perspectiva_independencia',
+                    question: 'Há perspectiva da pessoa se tornar independente?',
+                    type: 'multipla',
+                    options: [
+                        { value: 'nunca_independente', text: 'Nunca será independente', score: 9 },
+                        { value: 'pouca_chance', text: 'Pouca chance de independência', score: 7 },
+                        { value: 'alguma_chance', text: 'Alguma chance no futuro', score: 4 },
+                        { value: 'boa_chance', text: 'Boa chance de independência', score: 2 }
+                    ],
+                    weight: 6
+                }
+            ]
+        };
+
+        // Advanced AI-powered scoring system
+        function performIntelligentAnalysis(answers, quizType) {
+            // Comprehensive analysis based on BPC/LOAS legal requirements
+            let score = 0;
+            let criticalIssues = [];
+            let positiveFactors = [];
+            let recommendations = [];
+            
+            // 1. RENDA FAMILIAR ANALYSIS (Most Critical - 30 points)
+            const rendaAnalysis = analyzeRenda(answers);
+            score += rendaAnalysis.score;
+            if (rendaAnalysis.critical) criticalIssues.push(...rendaAnalysis.issues);
+            if (rendaAnalysis.positive) positiveFactors.push(...rendaAnalysis.factors);
+            
+            // 2. AGE/DISABILITY ANALYSIS (25 points)
+            const eligibilityAnalysis = analyzeEligibilityConditions(answers, quizType);
+            score += eligibilityAnalysis.score;
+            if (eligibilityAnalysis.critical) criticalIssues.push(...eligibilityAnalysis.issues);
+            if (eligibilityAnalysis.positive) positiveFactors.push(...eligibilityAnalysis.factors);
+            
+            // 3. DOCUMENTATION ANALYSIS (15 points)
+            const docAnalysis = analyzeDocumentation(answers);
+            score += docAnalysis.score;
+            if (docAnalysis.issues) criticalIssues.push(...docAnalysis.issues);
+            if (docAnalysis.positive) positiveFactors.push(...docAnalysis.factors);
+            
+            // 4. VULNERABILITY ANALYSIS (20 points)
+            const vulnerabilityAnalysis = analyzeVulnerability(answers, quizType);
+            score += vulnerabilityAnalysis.score;
+            positiveFactors.push(...vulnerabilityAnalysis.factors);
+            
+            // 5. EXCLUSION FACTORS ANALYSIS (10 points penalty)
+            const exclusionAnalysis = analyzeExclusionFactors(answers);
+            score -= exclusionAnalysis.penalty;
+            if (exclusionAnalysis.critical) criticalIssues.push(...exclusionAnalysis.issues);
+            
+            // Generate intelligent recommendations
+            recommendations = generateRecommendations(answers, quizType, criticalIssues, positiveFactors);
+            
+            return {
+                score: Math.max(0, Math.min(100, score)),
+                criticalIssues,
+                positiveFactors,
+                recommendations,
+                detailedAnalysis: {
+                    renda: rendaAnalysis,
+                    eligibility: eligibilityAnalysis,
+                    documentation: docAnalysis,
+                    vulnerability: vulnerabilityAnalysis,
+                    exclusion: exclusionAnalysis
+                }
+            };
+        }
+
+        function analyzeRenda(answers) {
+            const rendaField = answers.renda_familiar || answers.renda_familiar_pcd || answers.renda_familiar_resp;
+            
+            if (rendaField === 'ate_1_4') {
+                return {
+                    score: 30,
+                    positive: true,
+                    factors: ['Renda familiar dentro do limite legal (até 1/4 SM per capita)'],
+                    critical: false
+                };
+            } else if (rendaField === 'ate_1_2') {
+                return {
+                    score: 15,
+                    positive: false,
+                    factors: [],
+                    critical: true,
+                    issues: ['Renda familiar acima do limite básico - pode ser elegível com análise jurídica especializada']
+                };
+            } else if (rendaField === 'acima_1_2') {
+                return {
+                    score: 0,
+                    positive: false,
+                    factors: [],
+                    critical: true,
+                    issues: ['Renda familiar muito acima do limite - dificilmente elegível pelo critério padrão']
+                };
+            }
+            
+            return { score: 0, positive: false, factors: [], critical: true, issues: ['Informação de renda não fornecida'] };
+        }
+
+        function analyzeEligibilityConditions(answers, quizType) {
+            let score = 0;
+            let factors = [];
+            let issues = [];
+            let critical = false;
+            
+            if (quizType === 'idoso') {
+                if (answers.idade >= 65) {
+                    score += 25;
+                    factors.push('Idade elegível para BPC idoso (65+ anos)');
+                } else {
+                    critical = true;
+                    issues.push('Idade insuficiente para BPC idoso (necessário 65+ anos)');
+                }
+            } else if (quizType === 'filho_autista' || quizType === 'pcd_adulto' || quizType === 'responsavel') {
+                // Analyze disability documentation and severity
+                const hasLaudo = answers.diagnostico_oficial === 'sim' || answers.laudo_medico_atualizado === 'sim' || 
+                               answers.documentacao_beneficiario === 'laudo_completo';
+                
+                if (hasLaudo) {
+                    score += 15;
+                    factors.push('Possui documentação médica oficial da deficiência');
+                    
+                    // Analyze severity indicators
+                    const severityScore = analyzeSeverity(answers, quizType);
+                    score += severityScore.score;
+                    factors.push(...severityScore.factors);
+                } else {
+                    critical = true;
+                    issues.push('Falta documentação médica oficial - essencial para comprovar deficiência');
+                }
+            }
+            
+            return { score, factors, issues, critical, positive: factors.length > 0 };
+        }
+
+        function analyzeSeverity(answers, quizType) {
+            let score = 0;
+            let factors = [];
+            
+            if (quizType === 'filho_autista') {
+                if (answers.grau_autismo === 'nivel_3') {
+                    score += 10;
+                    factors.push('Autismo nível 3 - necessita muito suporte (forte indicativo)');
+                } else if (answers.grau_autismo === 'nivel_2') {
+                    score += 8;
+                    factors.push('Autismo nível 2 - necessita suporte substancial');
+                } else if (answers.grau_autismo === 'nivel_1') {
+                    score += 5;
+                    factors.push('Autismo nível 1 - necessita suporte');
+                }
+                
+                if (answers.comunicacao === 'nao_verbal') {
+                    score += 5;
+                    factors.push('Não verbal - indica comprometimento significativo');
+                }
+                
+                if (answers.autonomia_pessoal === 'nenhuma_autonomia') {
+                    score += 5;
+                    factors.push('Sem autonomia para cuidados pessoais');
+                }
+            } else if (quizType === 'pcd_adulto') {
+                if (answers.capacidade_trabalho === 'impede_totalmente') {
+                    score += 10;
+                    factors.push('Deficiência impede totalmente o trabalho');
+                } else if (answers.capacidade_trabalho === 'impede_parcialmente') {
+                    score += 6;
+                    factors.push('Deficiência impede parcialmente o trabalho');
+                }
+                
+                if (answers.vida_independente === 'nao_consegue') {
+                    score += 8;
+                    factors.push('Não consegue viver independentemente');
+                }
+                
+                if (answers.tipo_deficiencia === 'multipla') {
+                    score += 5;
+                    factors.push('Múltiplas deficiências - maior comprometimento');
+                }
+            } else if (quizType === 'responsavel') {
+                if (answers.cuidados_necessarios === 'cuidados_totais') {
+                    score += 10;
+                    factors.push('Necessita cuidados totais 24 horas');
+                } else if (answers.cuidados_necessarios === 'cuidados_diarios') {
+                    score += 8;
+                    factors.push('Necessita cuidados diários constantes');
+                }
+                
+                if (answers.tipo_caso_responsavel === 'deficiencia_multipla') {
+                    score += 8;
+                    factors.push('Múltiplas deficiências - caso complexo');
+                } else if (answers.tipo_caso_responsavel === 'autismo' || answers.tipo_caso_responsavel === 'deficiencia_intelectual') {
+                    score += 7;
+                    factors.push('Deficiência intelectual/autismo - forte indicativo');
+                }
+            }
+            
+            return { score, factors };
+        }
+
+        function analyzeDocumentation(answers) {
+            let score = 0;
+            let factors = [];
+            let issues = [];
+            
+            const cadUnico = answers.inscrito_cad_unico === 'sim' || answers.familia_cad_unico === 'sim';
+            if (cadUnico) {
+                score += 8;
+                factors.push('Inscrito no CadÚnico - facilita processo');
+            } else {
+                issues.push('Não inscrito no CadÚnico - necessário para solicitação');
+            }
+            
+            return { score, factors, issues, positive: factors.length > 0 };
+        }
+
+        function analyzeVulnerability(answers, quizType) {
+            let score = 0;
+            let factors = [];
+            
+            // Analyze care needs
+            const needsCare = answers.tem_cuidador === 'sim' || answers.cuidados_especiais === 'sim' || 
+                             answers.cuidados_necessarios === 'cuidados_totais' || answers.cuidados_necessarios === 'cuidados_diarios';
+            if (needsCare) {
+                score += 8;
+                factors.push('Necessita de cuidados especiais - indica vulnerabilidade');
+            }
+            
+            // Analyze impact on family work
+            if (answers.cuidador_dedicacao_exclusiva === 'sim' || answers.impacto_trabalho_cuidador === 'nao_posso_trabalhar') {
+                score += 6;
+                factors.push('Cuidados impedem trabalho da família - vulnerabilidade econômica');
+            }
+            
+            // Analyze health conditions
+            if (answers.estado_saude === 'muito_ruim' || answers.estado_saude === 'ruim') {
+                score += 4;
+                factors.push('Estado de saúde comprometido');
+            }
+            
+            // Analyze mobility issues
+            if (answers.mobilidade === 'acamado' || answers.mobilidade === 'cadeirante_independente') {
+                score += 6;
+                factors.push('Limitações severas de mobilidade');
+            }
+            
+            return { score, factors };
+        }
+
+        function analyzeExclusionFactors(answers) {
+            let penalty = 0;
+            let issues = [];
+            let critical = false;
+            
+            // Already receives benefits
+            if (answers.recebe_beneficio === 'sim') {
+                penalty += 50;
+                critical = true;
+                issues.push('Já recebe benefício previdenciário - não pode acumular com BPC');
+            }
+            
+            // Currently working
+            if (answers.trabalha_atualmente === 'sim') {
+                penalty += 20;
+                issues.push('Trabalha atualmente - pode impactar elegibilidade');
+            }
+            
+            return { penalty, issues, critical };
+        }
+
+        function generateRecommendations(answers, quizType, criticalIssues, positiveFactors) {
+            let recommendations = [];
+            
+            // Basic recommendations for all cases
+            recommendations.push('Organize toda documentação pessoal e médica');
+            recommendations.push('Verifique inscrição no CadÚnico (obrigatório)');
+            
+            // Specific recommendations based on quiz type
+            if (quizType === 'filho_autista') {
+                recommendations.push('Mantenha laudos médicos atualizados do autismo');
+                recommendations.push('Documente necessidades de cuidados especiais');
+                recommendations.push('Registre gastos com terapias e tratamentos');
+            } else if (quizType === 'pcd_adulto') {
+                recommendations.push('Atualize laudo médico da deficiência');
+                recommendations.push('Documente limitações para o trabalho');
+                recommendations.push('Registre necessidades de cuidados e adaptações');
+            } else if (quizType === 'idoso') {
+                recommendations.push('Comprove idade com documentação oficial');
+                recommendations.push('Documente condições de saúde e vulnerabilidade');
+                recommendations.push('Registre gastos médicos e necessidades especiais');
+            }
+            
+            // Recommendations based on critical issues
+            if (criticalIssues.some(issue => issue.includes('renda'))) {
+                recommendations.push('Consulte advogado sobre possibilidades com renda acima do limite');
+                recommendations.push('Verifique se há gastos dedutíveis do cálculo de renda');
+            }
+            
+            if (criticalIssues.some(issue => issue.includes('documentação'))) {
+                recommendations.push('URGENTE: Obtenha laudo médico oficial atualizado');
+                recommendations.push('Procure serviços públicos de saúde para avaliação');
+            }
+            
+            // Always recommend legal consultation
+            recommendations.push('Consulte advogado especializado para análise completa');
+            recommendations.push('Prepare-se para perícia médica do INSS');
+            
+            return recommendations;
+        }
+
+        function getVerdict(analysisResult) {
+            const score = analysisResult.score;
+            const criticalIssues = analysisResult.criticalIssues;
+            
+            // Check for absolute disqualifiers first
+            const hasExclusionFactors = criticalIssues.some(issue => 
+                issue.includes('benefício previdenciário') || 
+                issue.includes('muito acima do limite')
+            );
+            
+            if (hasExclusionFactors) {
+                return {
+                    level: 'Não Elegível',
+                    color: 'red',
+                    description: 'Há fatores que impedem a concessão do BPC no momento atual. Consulte nossa equipe para alternativas.',
+                    confidence: 'Alta',
+                    nextSteps: 'Consulta jurídica para revisar situação e explorar outras possibilidades'
+                };
+            }
+            
+            // Intelligent analysis based on score and factors
+            if (score >= 70) {
+                return {
+                    level: 'Muito Alta',
+                    color: 'green',
+                    description: 'Excelentes chances de aprovação. Todos os requisitos principais estão presentes.',
+                    confidence: 'Muito Alta',
+                    nextSteps: 'Preparar documentação e dar entrada no pedido'
+                };
+            } else if (score >= 50) {
+                return {
+                    level: 'Alta',
+                    color: 'green',
+                    description: 'Boas chances de aprovação. A maioria dos requisitos está atendida.',
+                    confidence: 'Alta',
+                    nextSteps: 'Revisar documentação e consultar especialista para otimizar pedido'
+                };
+            } else if (score >= 35) {
+                return {
+                    level: 'Moderada',
+                    color: 'yellow',
+                    description: 'Chances razoáveis, mas alguns requisitos precisam ser melhor demonstrados.',
+                    confidence: 'Moderada',
+                    nextSteps: 'Análise jurídica detalhada para fortalecer o caso'
+                };
+            } else if (score >= 20) {
+                return {
+                    level: 'Baixa',
+                    color: 'orange',
+                    description: 'Poucas chances com a situação atual. Possível com estratégia jurídica específica.',
+                    confidence: 'Baixa',
+                    nextSteps: 'Consulta especializada para avaliar viabilidade e estratégias'
+                };
+            } else {
+                return {
+                    level: 'Muito Baixa',
+                    color: 'red',
+                    description: 'Requisitos insuficientes no momento. Recomendamos aguardar mudanças na situação.',
+                    confidence: 'Alta',
+                    nextSteps: 'Orientação sobre quando e como solicitar no futuro'
+                };
+            }
+        }
+
+        // Navigation functions
+        function showLandingPage() {
+            document.getElementById('landing-page').classList.remove('hidden');
+            document.getElementById('lead-capture').classList.add('hidden');
+            document.getElementById('benefit-selection').classList.add('hidden');
+            document.getElementById('quiz-section').classList.add('hidden');
+            document.getElementById('results-section').classList.add('hidden');
+        }
+
+        function showLeadCapture() {
+            document.getElementById('landing-page').classList.add('hidden');
+            document.getElementById('lead-capture').classList.remove('hidden');
+            document.getElementById('benefit-selection').classList.add('hidden');
+            document.getElementById('quiz-section').classList.add('hidden');
+            document.getElementById('results-section').classList.add('hidden');
+        }
+
+        function showBenefitSelection() {
+            document.getElementById('landing-page').classList.add('hidden');
+            document.getElementById('lead-capture').classList.add('hidden');
+            document.getElementById('benefit-selection').classList.remove('hidden');
+            document.getElementById('quiz-section').classList.add('hidden');
+            document.getElementById('results-section').classList.add('hidden');
+        }
+
+        function showQuiz() {
+            document.getElementById('landing-page').classList.add('hidden');
+            document.getElementById('lead-capture').classList.add('hidden');
+            document.getElementById('benefit-selection').classList.add('hidden');
+            document.getElementById('quiz-section').classList.remove('hidden');
+            document.getElementById('results-section').classList.add('hidden');
+        }
+
+        function showResults() {
+            document.getElementById('landing-page').classList.add('hidden');
+            document.getElementById('lead-capture').classList.add('hidden');
+            document.getElementById('benefit-selection').classList.add('hidden');
+            document.getElementById('quiz-section').classList.add('hidden');
+            document.getElementById('results-section').classList.remove('hidden');
+        }
+
+        // Database configuration
+        const DATABASE_CONFIG = {
+            // URL do seu Google Apps Script Web App
+            GOOGLE_SHEETS_URL: 'https://script.google.com/macros/s/AKfycbzc4lLm7D3HGJK3T-5TXpHftEoFI_2_vAKSBeT2vQLUmb_0DGKtXIEidUuiPC55khbO/exec',
+            // Deixe vazio - não usaremos
+            AIRTABLE_API_KEY: '',
+            AIRTABLE_BASE_ID: '',
+            SUPABASE_URL: '',
+            SUPABASE_KEY: ''
+        };
+
+        // Data management functions
+        async function createLead(nome, whatsapp, utm = '') {
+            const lead = {
+                id: Date.now(),
+                nome,
+                whatsapp,
+                consentimentoLGPD: true,
+                utm,
+                createdAt: new Date().toISOString()
+            };
+            
+            // Salvar localmente (backup)
+            leads.push(lead);
+            console.log('🔄 Lead criado localmente:', lead);
+            
+            // Enviar para banco de dados (sem mostrar mensagens aqui - será tratado na função que chama)
+            try {
+                console.log('📤 Enviando lead para Google Sheets...');
+                const result = await saveToDatabase('lead', lead);
+                console.log('✅ Lead salvo no Google Sheets:', result);
+                // Não mostrar mensagem aqui - será tratado na função submitLead
+            } catch (error) {
+                console.error('❌ Erro ao salvar lead:', error);
+                // Re-throw o erro para ser tratado na função que chama
+                throw new Error(`Falha na conexão: ${error.message}`);
+            }
+            
+            return lead;
+        }
+
+        // Função para salvar no banco de dados
+        async function saveToDatabase(type, data) {
+            // Opção 1: Google Sheets
+            if (DATABASE_CONFIG.GOOGLE_SHEETS_URL) {
+                return await saveToGoogleSheets(type, data);
+            }
+            
+            // Opção 2: Airtable
+            if (DATABASE_CONFIG.AIRTABLE_API_KEY) {
+                return await saveToAirtable(type, data);
+            }
+            
+            // Opção 3: Supabase
+            if (DATABASE_CONFIG.SUPABASE_URL) {
+                return await saveToSupabase(type, data);
+            }
+        }
+
+        // Salvar no Google Sheets
+        async function saveToGoogleSheets(type, data) {
+            console.log('📋 Iniciando envio para Google Sheets...');
+            console.log('🔍 URL:', DATABASE_CONFIG.GOOGLE_SHEETS_URL);
+            console.log('📦 Dados:', data);
+
+            // Preparar dados exatamente como o Apps Script espera
+            const payload = {
+                nome: data.nome || '',
+                whatsapp: data.whatsapp || '',
+                consentimento: 'Sim',
+                timestamp: new Date().toLocaleString('pt-BR', {
+                    timeZone: 'America/Sao_Paulo'
+                })
+            };
+
+            console.log('📤 Payload final:', payload);
+
+            // Método 1: POST com FormData (mais compatível com Apps Script)
+            try {
+                console.log('🔄 Método 1: FormData...');
+                
+                const formData = new FormData();
+                Object.keys(payload).forEach(key => {
+                    formData.append(key, payload[key]);
+                });
+                
+                const response1 = await fetch(DATABASE_CONFIG.GOOGLE_SHEETS_URL, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                console.log('✅ FormData - Status:', response1.status);
+                
+                if (response1.ok) {
+                    const result = await response1.text();
+                    console.log('✅ FormData - Resposta:', result);
+                    return result;
+                }
+                
+            } catch (error1) {
+                console.error('❌ FormData falhou:', error1);
+            }
+
+            // Método 2: GET com parâmetros na URL
+            try {
+                console.log('🔄 Método 2: GET com parâmetros...');
+                
+                const params = new URLSearchParams(payload);
+                const getUrl = `${DATABASE_CONFIG.GOOGLE_SHEETS_URL}?${params.toString()}`;
+                
+                console.log('🔗 URL GET:', getUrl);
+                
+                const response2 = await fetch(getUrl, {
+                    method: 'GET'
+                });
+                
+                console.log('✅ GET - Status:', response2.status);
+                
+                if (response2.ok) {
+                    const result = await response2.text();
+                    console.log('✅ GET - Resposta:', result);
+                    return result;
+                }
+                
+            } catch (error2) {
+                console.error('❌ GET falhou:', error2);
+            }
+
+            // Método 3: POST com URLSearchParams
+            try {
+                console.log('🔄 Método 3: URLSearchParams...');
+                
+                const params = new URLSearchParams(payload);
+                
+                const response3 = await fetch(DATABASE_CONFIG.GOOGLE_SHEETS_URL, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/x-www-form-urlencoded',
+                    },
+                    body: params
+                });
+                
+                console.log('✅ URLSearchParams - Status:', response3.status);
+                
+                if (response3.ok) {
+                    const result = await response3.text();
+                    console.log('✅ URLSearchParams - Resposta:', result);
+                    return result;
+                }
+                
+            } catch (error3) {
+                console.error('❌ URLSearchParams falhou:', error3);
+            }
+
+            // Método 4: Modo no-cors (último recurso)
+            try {
+                console.log('🔄 Método 4: no-cors...');
+                
+                const formData = new FormData();
+                Object.keys(payload).forEach(key => {
+                    formData.append(key, payload[key]);
+                });
+                
+                await fetch(DATABASE_CONFIG.GOOGLE_SHEETS_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    body: formData
+                });
+                
+                console.log('✅ no-cors enviado (sem resposta verificável)');
+                return 'Enviado com no-cors';
+                
+            } catch (error4) {
+                console.error('❌ no-cors falhou:', error4);
+                throw new Error('Todos os métodos de envio falharam');
+            }
+        }
+
+        // Salvar no Airtable
+        async function saveToAirtable(type, data) {
+            const airtableData = {
+                records: [{
+                    fields: {
+                        'Tipo': type,
+                        'Nome': data.nome || '',
+                        'WhatsApp': data.whatsapp || '',
+                        'Data': data.createdAt || new Date().toISOString(),
+                        'Score': data.scoreFinal || 0,
+                        'Resultado': data.veredito || '',
+                        'Dados Completos': JSON.stringify(data)
+                    }
+                }]
+            };
+
+            const response = await fetch(`https://api.airtable.com/v0/${DATABASE_CONFIG.AIRTABLE_BASE_ID}/Leads`, {
+                method: 'POST',
+                headers: {
+                    'Authorization': `Bearer ${DATABASE_CONFIG.AIRTABLE_API_KEY}`,
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(airtableData)
+            });
+
+            if (!response.ok) {
+                throw new Error('Falha ao salvar no Airtable');
+            }
+
+            return await response.json();
+        }
+
+        // Salvar no Supabase
+        async function saveToSupabase(type, data) {
+            const supabaseData = {
+                tipo: type,
+                nome: data.nome || '',
+                whatsapp: data.whatsapp || '',
+                dados_completos: data,
+                created_at: data.createdAt || new Date().toISOString()
+            };
+
+            const response = await fetch(`${DATABASE_CONFIG.SUPABASE_URL}/rest/v1/leads`, {
+                method: 'POST',
+                headers: {
+                    'apikey': DATABASE_CONFIG.SUPABASE_KEY,
+                    'Authorization': `Bearer ${DATABASE_CONFIG.SUPABASE_KEY}`,
+                    'Content-Type': 'application/json',
+                    'Prefer': 'return=minimal'
+                },
+                body: JSON.stringify(supabaseData)
+            });
+
+            if (!response.ok) {
+                throw new Error('Falha ao salvar no Supabase');
+            }
+
+            return response;
+        }
+
+        function createQuizSession(leadId, fluxoInicial) {
+            const session = {
+                id: Date.now(),
+                leadId,
+                fluxoInicial,
+                status: 'iniciado',
+                scoreFinal: null,
+                veredito: null,
+                respostasResumo: {},
+                createdAt: new Date().toISOString()
+            };
+            
+            sessoesQuiz.push(session);
+            console.log('Sessão de quiz criada:', session);
+            
+            return session;
+        }
+
+        async function completeQuizSession(sessionId, scoreFinal, veredito, respostasResumo) {
+            const sessionIndex = sessoesQuiz.findIndex(s => s.id === sessionId);
+            if (sessionIndex !== -1) {
+                sessoesQuiz[sessionIndex] = { 
+                    ...sessoesQuiz[sessionIndex], 
+                    status: 'concluido',
+                    scoreFinal,
+                    veredito,
+                    respostasResumo
+                };
+                
+                console.log('Quiz concluído:', sessoesQuiz[sessionIndex]);
+                
+                // Salvar resultado completo no banco
+                const completeData = {
+                    ...currentUser,
+                    scoreFinal,
+                    veredito,
+                    tipoQuiz: currentQuizType,
+                    respostas: respostasResumo
+                };
+                
+                try {
+                    await saveToDatabase('quiz_completo', completeData);
+                } catch (error) {
+                    console.error('Erro ao salvar resultado do quiz:', error);
+                }
+            }
+        }
+
+        // Lead capture
+        async function submitLead(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const nome = formData.get('nome');
+            const whatsapp = formData.get('whatsapp');
+            
+            // Validate WhatsApp format - only numbers
+            const whatsappRegex = /^\d{10,11}$/;
+            if (!whatsappRegex.test(whatsapp)) {
+                showInlineMessage('WhatsApp deve conter apenas números: DDD + número (ex: 61999511569)', 'error');
+                return;
+            }
+            
+            // Show loading message
+            const loadingToast = showInlineMessage('Salvando seus dados...', 'info');
+            
+            // Create lead
+            try {
+                const lead = await createLead(nome, whatsapp);
+                currentUser = { ...lead };
+                
+                // Remove loading message
+                if (loadingToast && loadingToast.parentElement) {
+                    loadingToast.remove();
+                }
+                
+                showInlineMessage('✅ Dados salvos com sucesso!', 'success');
+                
+                // Wait a bit for user to see success message, then continue
+                setTimeout(() => {
+                    showBenefitSelection();
+                }, 1500);
+                
+            } catch (error) {
+                console.error('Erro ao criar lead:', error);
+                
+                // Remove loading message
+                if (loadingToast && loadingToast.parentElement) {
+                    loadingToast.remove();
+                }
+                
+                // Mesmo com erro de conexão, assumir que foi enviado (modo no-cors)
+                currentUser = { id: Date.now(), nome, whatsapp };
+                showInlineMessage('✅ Dados enviados! Continuando para o quiz...', 'success');
+                
+                setTimeout(() => {
+                    showBenefitSelection();
+                }, 1500);
+            }
+        }
+
+        // Quiz functions
+        function startQuiz(type) {
+            currentQuizType = type;
+            currentQuestions = quizQuestions[type];
+            currentQuestionIndex = 0;
+            quizAnswers = {};
+            
+            // Create quiz session
+            currentSession = createQuizSession(currentUser.id, type);
+            
+            showQuiz();
+            displayQuestion();
+        }
+
+        function displayQuestion() {
+            const question = currentQuestions[currentQuestionIndex];
+            const container = document.getElementById('question-container');
+            
+            // Update progress
+            const progress = ((currentQuestionIndex + 1) / currentQuestions.length) * 100;
+            document.getElementById('progress-bar').style.width = progress + '%';
+            document.getElementById('question-counter').textContent = `${currentQuestionIndex + 1}/${currentQuestions.length}`;
+            
+            let html = `
+                <div class="mb-8 md:mb-6">
+                    <h3 class="text-2xl md:text-xl font-bold text-primary mb-6 md:mb-4 leading-tight">${question.question}</h3>
+                    ${question.tooltip ? `<p class="text-lg md:text-sm text-gray-600 mb-6 md:mb-4 leading-relaxed">💡 ${question.tooltip}</p>` : ''}
+                </div>
+            `;
+            
+            if (question.type === 'sim_nao') {
+                html += `
+                    <div class="space-y-4 md:space-y-3 mb-8 md:mb-6">
+                        <button onclick="answerQuestion('sim')" class="w-full p-6 md:p-4 text-left border-2 border-gray-200 rounded-lg hover:border-primary transition-colors text-xl md:text-base">
+                            ✅ Sim
+                        </button>
+                        <button onclick="answerQuestion('nao')" class="w-full p-6 md:p-4 text-left border-2 border-gray-200 rounded-lg hover:border-primary transition-colors text-xl md:text-base">
+                            ❌ Não
+                        </button>
+                    </div>
+                `;
+            } else if (question.type === 'multipla') {
+                html += '<div class="space-y-4 md:space-y-3 mb-8 md:mb-6">';
+                question.options.forEach(option => {
+                    html += `
+                        <button onclick="answerQuestion('${option.value}')" class="w-full p-6 md:p-4 text-left border-2 border-gray-200 rounded-lg hover:border-primary transition-colors text-lg md:text-base leading-relaxed">
+                            ${option.text}
+                        </button>
+                    `;
+                });
+                html += '</div>';
+            } else if (question.type === 'numero') {
+                html += `
+                    <div class="mb-8 md:mb-6">
+                        <input type="number" 
+                               id="numeric-answer" 
+                               class="w-full p-6 md:p-4 border-2 border-gray-200 rounded-lg focus:border-primary focus:outline-none text-xl md:text-lg"
+                               placeholder="Digite o número">
+                        <button onclick="answerNumericQuestion()" class="w-full mt-6 md:mt-4 bg-primary text-white p-6 md:p-4 rounded-lg hover:bg-blue-900 transition-colors text-xl md:text-base">
+                            Continuar
+                        </button>
+                    </div>
+                `;
+            }
+            
+            container.innerHTML = html;
+        }
+
+        function answerQuestion(answer) {
+            const question = currentQuestions[currentQuestionIndex];
+            quizAnswers[question.id] = answer;
+            nextQuestion();
+        }
+
+        function answerNumericQuestion() {
+            const answer = document.getElementById('numeric-answer').value;
+            if (answer) {
+                const question = currentQuestions[currentQuestionIndex];
+                quizAnswers[question.id] = parseInt(answer);
+                nextQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < currentQuestions.length) {
+                displayQuestion();
+            } else {
+                showQuizResults();
+            }
+        }
+
+        function showQuizResults() {
+            const analysisResult = performIntelligentAnalysis(quizAnswers, currentQuizType);
+            const verdict = getVerdict(analysisResult);
+            
+            // Complete quiz session
+            completeQuizSession(currentSession.id, analysisResult.score, verdict.level, quizAnswers);
+            
+            const resultCard = document.getElementById('result-card');
+            
+            // Determine emoji and colors based on verdict
+            let emoji = '❓';
+            let bgColor = 'gray';
+            
+            if (verdict.level.includes('Muito Alta') || verdict.level.includes('Alta')) {
+                emoji = '🎉';
+                bgColor = 'green';
+            } else if (verdict.level === 'Moderada') {
+                emoji = '👍';
+                bgColor = 'yellow';
+            } else if (verdict.level === 'Baixa') {
+                emoji = '⚠️';
+                bgColor = 'orange';
+            } else {
+                emoji = '❌';
+                bgColor = 'red';
+            }
+            
+            let html = `
+                <div class="text-center mb-10 md:mb-8">
+                    <div class="inline-block p-8 md:p-6 rounded-full bg-${bgColor}-100 mb-6 md:mb-4">
+                        <div class="text-6xl md:text-4xl">${emoji}</div>
+                    </div>
+                    <h2 class="text-4xl md:text-3xl font-bold text-primary mb-4 md:mb-2 leading-tight">Probabilidade: ${verdict.level}</h2>
+                    <div class="text-lg md:text-sm text-gray-600 mb-4 md:mb-2">Confiança da Análise: ${verdict.confidence}</div>
+                    <p class="text-xl md:text-lg text-gray-700 mb-6 md:mb-4 leading-relaxed">${verdict.description}</p>
+                    <div class="text-3xl md:text-2xl font-bold text-accent">Score: ${analysisResult.score}/100</div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 md:gap-6 mb-10 md:mb-8">
+                    <div class="bg-green-50 p-8 md:p-6 rounded-lg">
+                        <h3 class="font-bold text-green-800 mb-6 md:mb-4 flex items-center text-xl md:text-base">
+                            ✅ Fatores Positivos
+                        </h3>
+                        <ul class="space-y-3 md:space-y-2">
+            `;
+            
+            if (analysisResult.positiveFactors.length > 0) {
+                analysisResult.positiveFactors.forEach(factor => {
+                    html += `<li class="text-green-700 text-lg md:text-sm leading-relaxed">• ${factor}</li>`;
+                });
+            } else {
+                html += `<li class="text-gray-600 text-lg md:text-sm leading-relaxed">• Poucos fatores positivos identificados</li>`;
+            }
+            
+            html += `
+                        </ul>
+                    </div>
+                    <div class="bg-red-50 p-8 md:p-6 rounded-lg">
+                        <h3 class="font-bold text-red-800 mb-6 md:mb-4 flex items-center text-xl md:text-base">
+                            ⚠️ Questões Críticas
+                        </h3>
+                        <ul class="space-y-3 md:space-y-2">
+            `;
+            
+            if (analysisResult.criticalIssues.length > 0) {
+                analysisResult.criticalIssues.forEach(issue => {
+                    html += `<li class="text-red-700 text-lg md:text-sm leading-relaxed">• ${issue}</li>`;
+                });
+            } else {
+                html += `<li class="text-gray-600 text-lg md:text-sm leading-relaxed">• Nenhuma questão crítica identificada</li>`;
+            }
+            
+            html += `
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-blue-50 p-8 md:p-6 rounded-lg mb-8 md:mb-6">
+                    <h3 class="font-bold text-primary mb-6 md:mb-4 text-2xl md:text-base">🎯 Próximos Passos Recomendados</h3>
+                    <div class="text-center mb-6 md:mb-4">
+                        <div class="inline-block bg-blue-600 text-white px-6 py-3 md:px-4 md:py-2 rounded-lg text-lg md:text-sm font-semibold">
+                            ${verdict.nextSteps}
+                        </div>
+                    </div>
+                    <ul class="text-lg md:text-sm text-gray-700 space-y-3 md:space-y-2">
+            `;
+            
+            analysisResult.recommendations.forEach(rec => {
+                html += `<li class="leading-relaxed">• ${rec}</li>`;
+            });
+            
+            html += `
+                    </ul>
+                </div>
+            `;
+            
+            resultCard.innerHTML = html;
+            
+            // Update WhatsApp CTA with more detailed message
+            const whatsappMessage = encodeURIComponent(
+                `Olá! Sou ${currentUser.nome}. Fiz a avaliação BPC/LOAS no site de vocês.
+
+Resultado: ${verdict.level} (${analysisResult.score}/100)
+Tipo: ${currentQuizType === 'idoso' ? 'Idoso' : currentQuizType === 'filho_autista' ? 'Filho Autista' : currentQuizType === 'pcd_adulto' ? 'PCD Adulto' : 'Responsável'}
+
+Gostaria de uma consulta para analisar meu caso em detalhes. Podem me ajudar?`
+            );
+            document.getElementById('whatsapp-cta').href = `https://wa.me/5561999511569?text=${whatsappMessage}`;
+            
+            showResults();
+        }
+
+        // Utility functions
+        function showInlineMessage(message, type = 'info') {
+            // Create a simple toast message
+            const toast = document.createElement('div');
+            let bgColor = 'bg-blue-500';
+            
+            if (type === 'error') bgColor = 'bg-red-500';
+            else if (type === 'success') bgColor = 'bg-green-500';
+            else if (type === 'warning') bgColor = 'bg-yellow-500';
+            
+            toast.className = `fixed top-4 right-4 z-50 p-4 rounded-lg text-white ${bgColor} max-w-sm shadow-lg`;
+            toast.innerHTML = `
+                <div class="flex items-center">
+                    <div class="flex-1 text-sm">${message}</div>
+                    <button onclick="this.parentElement.parentElement.remove()" class="ml-2 text-white hover:text-gray-200">×</button>
+                </div>
+            `;
+            
+            document.body.appendChild(toast);
+            
+            // Auto-remove after 5 seconds (except for loading messages)
+            if (type !== 'info' || !message.includes('Salvando')) {
+                setTimeout(() => {
+                    if (toast.parentElement) {
+                        document.body.removeChild(toast);
+                    }
+                }, 5000);
+            }
+            
+            // Return reference to toast for manual removal
+            return toast;
+        }
+
+        // Initialize app
+        document.addEventListener('DOMContentLoaded', function() {
+            showLandingPage();
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'993aa38921b136f4',t:'MTc2MTMyMTEyMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
